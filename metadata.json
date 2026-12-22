@@ -1,0 +1,6 @@
+{
+  "name": "lqs Android Tweaks",
+  "description": "Futuristic rootless Android system monitoring, optimization shortcuts, gaming profiles, live wallpaper studio, extensions, and local backup utility.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

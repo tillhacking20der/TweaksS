@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">lqs Android Tweaks</string>
+    <string name="live_wallpaper_name">lqs Pulse Grid</string>
+    <string name="live_wallpaper_description">Battery-conscious obsidian live wallpaper with subtle neon telemetry nodes.</string>
+</resources>
